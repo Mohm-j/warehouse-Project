@@ -1,0 +1,26 @@
+[
+  {
+    "id": "120c8f75-066e-4b12-a312-57d230328e02",
+    "name": "test1",
+    "price": 1000,
+    "quantity": 10
+  },
+  {
+    "id": "e3e6999f-3a1b-4f0b-8c2e-0f3d82a27c30",
+    "name": "test2",
+    "price": 2000,
+    "quantity": 20
+  },
+  {
+    "id": "b623a552-d090-4601-95e8-e6cdcac22db8",
+    "name": "test3",
+    "price": 3000,
+    "quantity": 30
+  },
+  {
+    "id": "26431f59-7794-41af-a414-314706496a50",
+    "name": "test4",
+    "price": 4000,
+    "quantity": 40
+  }
+]
